@@ -1,0 +1,41 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-02-06T12:28:54.744Z",
+  "activeFeatures": [
+    "new_test1"
+  ],
+  "primaryFeature": "new_test1",
+  "features": {
+    "new_test1": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-06T12:28:54.744Z",
+        "lastUpdated": "2026-02-06T12:28:54.744Z"
+      },
+      "lastFile": "C:\\Users\\samsung\\2026\\01\\new_test1\\src\\components\\TodoFilter.tsx"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-02-06T10:18:50.940Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-02-06T12:28:54.744Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-02-06T12:28:54.744Z",
+      "feature": "new_test1",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}
